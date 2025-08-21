@@ -1,0 +1,5 @@
+tensorflow
+matplotlib
+nltk
+numpy
+jupyter
